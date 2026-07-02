@@ -1,2 +1,2 @@
-# Wholeness
-An interactive city builder embracing Christopher Alexander's Pattern Language 
+Wholeness is an open-source engine for growing living places.
+Inspired by Christopher Alexander's A Pattern Language and The Nature of Order, it models settlements as interconnected centres that reinforce one another. Every decision made by the engine is explainable.
